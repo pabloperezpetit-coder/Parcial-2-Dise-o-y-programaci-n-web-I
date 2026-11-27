@@ -1,0 +1,104 @@
+    <!DOCTYPE html>
+    <html lang="es-AR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Conocé a El Piberío, un estudio multimedial de Buenos Aires que experimenta con diseño, animación y código.">
+        <title>El Piberío | Estudio multimedial</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+        <header id="inicio">
+            <h1 id="logotipo"><a href="#" title="home">EL PIBERÍO</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#artista">Munch</a></li>
+                    <li><a href="#obra">La obra</a></li>
+                    <li><a class="enlace-contacto" href="#contacto">Hablemos ↗</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="portada" aria-labelledby="titulo-portada">
+                <p>Estudio multimedial / Buenos Aires</p>
+                <h2 id="titulo-portada">Tres miradas, un estudio</h2>
+                <p>Jugamos con el volumen, la luz y el movimiento para darle forma a una idea.</p>
+                <a href="#nosotros">Conocé el estudio ↓</a>
+                <figure>
+                    <div id="canvas-3d"></div>
+                    <figcaption>El grito, formado por cubos y luces móviles.</figcaption>
+                </figure>
+            </section>
+            <section id="nosotros">
+                <h2>Somos El Piberío</h2>
+                <p>Somos Gianella, Manuela y Pablo. En nuestro estudio cruzamos diseño, imagen en movimiento y programación. Una misma idea puede empezar en un boceto y terminar en una pieza que responde a quien la recorre.</p>
+                <h3>Lo que hacemos</h3>
+                <div class="servicios">
+                    <article><span aria-hidden="true">◐</span><h4>Identidad visual</h4><p>Diseñamos marcas y sistemas gráficos.</p></article>
+                    <article><span aria-hidden="true">▷</span><h4>Audiovisual</h4><p>Contamos historias con imagen, sonido y montaje.</p></article>
+                    <article><span aria-hidden="true">⌘</span><h4>Diseño web</h4><p>Creamos interfaces para explorar con el mouse o con el dedo.</p></article>
+                    <article><span aria-hidden="true">◇</span><h4>Animación 3D</h4><p>Construimos escenas con geometrías, materiales y luces.</p></article>
+                </div>
+            </section>
+            <section id="artista">
+                <h2>Del gesto a la señal</h2>
+                <p>¿Cómo se traduce una emoción a una pantalla? En este experimento llevamos las líneas ondulantes y el contraste expresivo de Munch a un paisaje de luces de neón.</p>
+                <a href="#obra">Ver la reinterpretación ↓</a>
+            </section>
+            <section id="obra" class="seccion interpretacion">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <div>
+                            <p class="etiqueta">04 / DEL PINCEL AL CÓDIGO</p>
+                            <h2>El grito,<br><em>forma por forma</em></h2>
+                        </div>
+                        <p>Una interpretación geométrica.<br>La misma emoción, otro lenguaje.</p>
+                    </div>
+                    <div class="obra-interior">
+                        <figure class="canvas-figura">
+                            <div id="canvas-obra" aria-label="Interpretación geométrica de El grito">
+                                <p id="estado-canvas">Preparando la obra…</p>
+                            </div>
+                            <figcaption>
+                                <span>EL GRITO / INTERPRETACIÓN DIGITAL</span>
+                                <span>EL PIBERÍO · 2026</span>
+                            </figcaption>
+                        </figure>
+                        <div class="obra-texto">
+                            <span class="sello" aria-hidden="true">✳</span>
+                            <h3>La emoción<br>también tiene forma</h3>
+                            <p>El rostro, las manos, el puente y el paisaje se reconstruyen con figuras básicas. Círculos, elipses, triángulos y líneas se combinan para volver reconocible una imagen icónica.</p>
+                            <p>El contraste entre el cielo cálido y el paisaje oscuro, junto con la perspectiva del puente, sostiene la tensión de esta versión.</p>
+                            <button id="descargar-obra" class="boton boton-claro" type="button" disabled>Guardar interpretación <span aria-hidden="true">↓</span></button>
+                            <p class="pie-nota">Una nueva lectura de la obra original de Edvard Munch.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="equipo">
+                <h2>Detrás del estudio</h2>
+                <p id="ayuda-arrastre">Arrastrá una ficha y soltala para cambiarla de lugar.</p>
+                <div id="zona-arrastre" aria-describedby="ayuda-arrastre">
+                    <figure id="ficha-gianella" class="ficha-arrastrable"><img src="assets/gianella.jpg" alt="Retrato de Gianella Costelaz" loading="lazy"><figcaption>Gianella Costelaz</figcaption></figure>
+                    <figure id="ficha-manuela" class="ficha-arrastrable"><img src="assets/manuela.jpg" alt="Retrato de Manuela Lanusse" loading="lazy"><figcaption>Manuela Lanusse</figcaption></figure>
+                    <figure id="ficha-pablo" class="ficha-arrastrable"><img src="assets/pablo.jpg" alt="Retrato de Pablo Pérez Petit" loading="lazy"><figcaption>Pablo Pérez Petit</figcaption></figure>
+                </div>
+            </section>
+            <section id="contacto">
+                <h2>Hablemos</h2>
+                <p>¿Tenés una idea para una marca, una animación o una experiencia interactiva? Conversemos sobre cómo darle forma.</p>
+            </section>
+        </main>
+        <footer>
+            <p>El Piberío · Buenos Aires</p>
+            <p>Diseño Multimedial · Diseño y Programación Web I · Turno tarde · Comisión DMT3AP</p>
+            <p>Docente: Omar Toyos · Segundo parcial · Noviembre de 2026</p>
+            <a href="#inicio">Volver al inicio ↑</a>
+        </footer>
+        <script src="vendor/p5.min.js"></script>
+        <script src="js/obra.js"></script>
+        <script src="js/sketch-grito.js"></script>
+        <script src="js/equipo.js"></script>
+    </body>
+    </html>
